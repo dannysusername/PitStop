@@ -2,7 +2,7 @@
 
 **Pit Stop is live — just open it in your browser:**
 
-### 👉 https://pitstop-8463842bfa02.herokuapp.com
+### 👉 https://pitstop.danielibarra.com
 
 No install, no setup, nothing to download. Register a free account, or try the demo login
 (`demo@pitstop.app` / `pitstop123`). Everything below is for people who want to *develop*
@@ -90,7 +90,7 @@ A merge into `main` **deploys to production automatically** — Heroku's GitHub 
 
 | Environment | App | URL |
 |---|---|---|
-| Production | `pitstop` (Heroku, eco dyno) | https://pitstop-8463842bfa02.herokuapp.com |
+| Production | `pitstop` (Heroku, eco dyno) | https://pitstop.danielibarra.com |
 
 - `main` is protected: no direct pushes — work on a branch, open a PR, one approving review (not the author) merges it.
 - Merging to `main` is deploying: the Heroku build runs the `heroku` Maven profile (builds the React app, packages it into the jar) and Flyway applies any new migrations on boot.
